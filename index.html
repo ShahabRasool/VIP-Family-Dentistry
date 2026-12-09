@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIP Family &amp; Sedation Dentistry | Sleep Dentistry in Cottonwood, AZ</title>
+  <meta name="description" content="VIP Family and Sedation Dentistry in Cottonwood, AZ — IV sedation, nitrous oxide, implants, dentures, root canals, oral surgery and emergency care. Serving Verde Valley, Sedona, Flagstaff and Prescott since 2010.">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <script src="assets/vendor/tailwind-browser.js"></script>
+
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+
+      --color-night: #1a0d13;      /* desert night / wine */
+      --color-wine: #2e1520;
+      --color-plum: #4a2233;
+      --color-ember: #e2725b;      /* red-rock rose clay */
+      --color-ember-dark: #c4573f;
+      --color-saffron: #f4b942;    /* sunrise */
+      --color-lilac: #c9b8f0;      /* dusk sky */
+      --color-cream: #fbf5ee;
+      --color-shell: #f3e9de;
+
+      --animate-float: float 7s ease-in-out infinite;
+      --animate-float-rev: float-rev 9s ease-in-out infinite;
+      --animate-twinkle: twinkle 3s ease-in-out infinite;
+      --animate-sunrise: sunrise 2.8s cubic-bezier(.2,.7,.2,1) both;
+      --animate-orbit: orbit 26s linear infinite;
+      --animate-orbit-rev: orbit 26s linear infinite reverse;
+      --animate-marquee: marquee 40s linear infinite;
+      --animate-breathe: breathe 8s ease-in-out infinite;
+      --animate-shine: shine 3.5s ease-in-out infinite;
+      --animate-word: word-in .7s cubic-bezier(.2,.7,.2,1) both;
+      --animate-dash: dash 3s ease-out forwards;
+
+      @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-14px) } }
+      @keyframes float-rev { 0%,100% { transform: translateY(0) } 50% { transform: translateY(14px) } }
+      @keyframes twinkle { 0%,100% { opacity: .15 } 50% { opacity: 1 } }
+      @keyframes sunrise { from { transform: translate(-50%, 60%) scale(.8); opacity: 0 } to { transform: translate(-50%, 0) scale(1); opacity: 1 } }
+      @keyframes orbit { to { transform: rotate(360deg) } }
+      @keyframes marquee { to { transform: translateX(-50%) } }
+      @keyframes breathe { 0%,100% { transform: scale(.72) } 50% { transform: scale(1) } }
+      @keyframes shine { 0% { background-position: 200% 0 } 100% { background-position: -200% 0 } }
+      @keyframes word-in { from { opacity: 0; transform: translateY(60%) rotateX(-60deg); filter: blur(6px) } to { opacity: 1; transform: none; filter: blur(0) } }
+      @keyframes dash { to { stroke-dashoffset: 0 } }
+    }
+
+    /* scroll-reveal (small helper — cannot be expressed in utilities alone) */
+    .reveal { opacity: 0; transform: translateY(32px) scale(.98); transition: opacity 1s cubic-bezier(.2,.7,.2,1), transform 1s cubic-bezier(.2,.7,.2,1); }
+    .reveal.is-in { opacity: 1; transform: none; }
+    .reveal-left { opacity: 0; transform: translateX(-40px); transition: all 1s cubic-bezier(.2,.7,.2,1); }
+    .reveal-left.is-in { opacity: 1; transform: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .reveal-left { opacity: 1; transform: none; transition: none; }
+      *, *::before, *::after { animation: none !important; transition-duration: 0s !important; scroll-behavior: auto !important; }
+    }
+  </style>
+  <style>
+    /* solid dark header once scrolled (keeps white menu text readable on light sections) */
+    #nav.nav-solid { background-color: rgb(26 13 19 / .92) !important; border-color: rgb(255 255 255 / .08) !important; box-shadow: 0 20px 40px -12px rgb(26 13 19 / .45); }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "VIP Family and Sedation Dentistry",
+    "url": "https://www.vipdentistryaz.com/",
+    "logo": "https://static.wixstatic.com/media/1036c2_2b8338c3b25e4bf8ab555c9aa5618588~mv2.png",
+    "image": "https://static.wixstatic.com/media/11062b_57898a466820498a88fef85ab7633f01~mv2_d_3888_2592_s_4_2.jpg",
+    "telephone": "+1-928-634-5566",
+    "faxNumber": "+1-928-634-1363",
+    "email": "vipfamily.sedationdentistry@gmail.com",
+    "foundingDate": "2010",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "830 S Main St, Suite 1D",
+      "addressLocality": "Cottonwood",
+      "addressRegion": "AZ",
+      "postalCode": "86326",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "17:00" }
+    ],
+    "areaServed": ["Cottonwood", "Verde Valley", "Sedona", "Flagstaff", "Prescott"],
+    "availableService": ["IV Sedation", "Nitrous Oxide", "Oral Conscious Sedation", "Dental Implants", "Dentures", "Root Canals", "Oral Surgery", "Emergency Dentistry", "Pediatric Dentistry"]
+  }
+  </script>
+</head>
+
+<body class="bg-cream font-sans text-night antialiased selection:bg-ember selection:text-white">
+
+  <!-- tooth-shaped clip path for hero image -->
+  <svg width="0" height="0" class="absolute" aria-hidden="true">
+    <defs>
+      <clipPath id="tooth" clipPathUnits="objectBoundingBox">
+        <path d="M0.5,0.09 C0.63,0.01 0.9,-0.02 0.965,0.2 C1.02,0.41 0.92,0.55 0.875,0.7 C0.83,0.86 0.8,1 0.7,1 C0.6,1 0.6,0.79 0.5,0.79 C0.4,0.79 0.4,1 0.3,1 C0.2,1 0.17,0.86 0.125,0.7 C0.08,0.55 -0.02,0.41 0.035,0.2 C0.1,-0.02 0.37,0.01 0.5,0.09 Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- scroll progress -->
+  <div id="progress" class="fixed inset-x-0 top-0 z-[60] h-1 origin-left scale-x-0 bg-gradient-to-r from-lilac via-ember to-saffron"></div>
+
+  <!-- cursor glow (desktop) -->
+  <div id="glow" aria-hidden="true" class="pointer-events-none fixed left-0 top-0 z-0 hidden size-[28rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-ember/10 blur-3xl lg:block"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="fixed inset-x-0 top-0 z-50">
+    <div class="mx-auto max-w-7xl px-4 pt-4">
+      <nav id="nav" class="flex items-center justify-between rounded-2xl border border-white/10 bg-white/5 px-3 py-2.5 text-cream backdrop-blur-xl transition-all duration-500">
+        <a href="#" class="flex items-center gap-3">
+          <span class="grid size-12 place-items-center overflow-hidden rounded-xl bg-white/95 p-1 shadow-lg">
+            <img src="assets/images/logo.png" alt="VIP Family and Sedation Dentistry logo" class="h-full w-auto">
+          </span>
+          <span class="leading-tight">
+            <span class="block font-display text-lg font-extrabold tracking-tight">VIP Dentistry</span>
+            <span class="block text-[10px] uppercase tracking-[.25em] opacity-60">Family &amp; Sedation · AZ</span>
+          </span>
+        </a>
+
+        <ul class="hidden items-center gap-1 text-sm font-medium lg:flex">
+          <li><a href="#" class="rounded-xl px-4 py-2 transition hover:bg-white/10">Home</a></li>
+          <li><a href="#treatments" class="rounded-xl px-4 py-2 transition hover:bg-white/10">Treatments</a></li>
+          <li><a href="#sedation" class="rounded-xl px-4 py-2 transition hover:bg-white/10">Sedation</a></li>
+          <li><a href="#patient-info" class="rounded-xl px-4 py-2 transition hover:bg-white/10">Patient Info</a></li>
+          <li><a href="#forms" class="rounded-xl px-4 py-2 transition hover:bg-white/10">Forms</a></li>
+          <li><a href="#contact" class="rounded-xl px-4 py-2 transition hover:bg-white/10">Contact</a></li>
+        </ul>
+
+        <div class="flex items-center gap-2">
+          <a href="tel:+19286345566" class="hidden items-center gap-2 rounded-xl px-3 py-2.5 text-sm font-semibold transition hover:bg-white/10 md:inline-flex">
+            <span class="relative flex size-2"><span class="absolute inline-flex size-full animate-ping rounded-full bg-saffron"></span><span class="relative inline-flex size-2 rounded-full bg-saffron"></span></span>
+            (928) 634-5566
+          </a>
+          <a href="#appointment" data-magnetic class="rounded-xl bg-ember px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-ember/30 transition hover:bg-ember-dark">Book Visit</a>
+          <button id="menu-btn" class="grid size-10 place-items-center rounded-xl bg-white/10 lg:hidden" aria-label="Open menu" aria-expanded="false">
+            <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></svg>
+          </button>
+        </div>
+      </nav>
+
+      <div id="mobile-menu" class="mt-2 hidden rounded-2xl border border-white/10 bg-night/90 p-3 text-cream backdrop-blur-xl lg:hidden">
+        <ul class="grid gap-1 font-medium">
+          <li><a href="#" class="block rounded-xl px-4 py-3 hover:bg-white/10">Home</a></li>
+          <li><a href="#treatments" class="block rounded-xl px-4 py-3 hover:bg-white/10">Treatments</a></li>
+          <li><a href="#sedation" class="block rounded-xl px-4 py-3 hover:bg-white/10">Sedation</a></li>
+          <li><a href="#patient-info" class="block rounded-xl px-4 py-3 hover:bg-white/10">Patient Info</a></li>
+          <li><a href="#forms" class="block rounded-xl px-4 py-3 hover:bg-white/10">Forms</a></li>
+          <li><a href="#contact" class="block rounded-xl px-4 py-3 hover:bg-white/10">Contact</a></li>
+          <li><a href="tel:+19286345566" class="block rounded-xl px-4 py-3 font-bold text-saffron">Call (928) 634-5566</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- ================= HERO : "Sedona Night → Sunrise" ================= -->
+    <section id="hero" class="relative isolate min-h-[100svh] overflow-hidden bg-gradient-to-b from-night via-wine to-plum pt-32 pb-40 text-cream">
+
+      <!-- stars -->
+      <div id="stars" aria-hidden="true" class="absolute inset-0 -z-10"></div>
+
+      <!-- rising sun -->
+      <div aria-hidden="true" class="absolute bottom-24 left-1/2 -z-10 size-[44rem] animate-sunrise rounded-full bg-gradient-to-t from-saffron via-ember to-lilac/0 opacity-70 blur-2xl"></div>
+
+      <!-- red-rock mesas (parallax layers) -->
+      <svg data-parallax="0.15" aria-hidden="true" class="absolute bottom-0 left-0 -z-10 w-full text-plum" viewBox="0 0 1440 260" preserveAspectRatio="none" fill="currentColor"><path d="M0 260V170l90-10 40-60h110l30 50 120 10 60-90h70l50 70 160 20 40-50h120l60 60 140-10 70-80h90l40 70 150 20v110Z"/></svg>
+      <svg data-parallax="0.3" aria-hidden="true" class="absolute bottom-0 left-0 -z-10 w-full text-ember/70" viewBox="0 0 1440 200" preserveAspectRatio="none" fill="currentColor"><path d="M0 200v-60l160-20 50-60h90l40 70 200 10 70-40h80l60 50 220-10 50-70h120l40 80 260 10v40Z"/></svg>
+      <svg aria-hidden="true" class="absolute bottom-0 left-0 -z-10 w-full text-cream" viewBox="0 0 1440 90" preserveAspectRatio="none" fill="currentColor"><path d="M0 90V50c240-40 480-40 720-10s480 30 720-10v60Z"/></svg>
+
+      <div class="mx-auto grid max-w-7xl items-center gap-16 px-5 lg:grid-cols-12">
+        <!-- copy -->
+        <div class="lg:col-span-7">
+          <p class="reveal inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-sm backdrop-blur">
+            <span id="status-dot" class="size-2 rounded-full bg-saffron"></span>
+            <span id="open-status">Cottonwood, AZ · Since 2010</span>
+          </p>
+
+          <h1 class="mt-7 font-display text-5xl font-extrabold leading-[0.95] tracking-tight sm:text-7xl xl:text-[5.6rem]">
+            <span class="reveal block">Sleep through</span>
+            <span class="reveal block">your
+              <span class="relative inline-block [perspective:600px]">
+                <span id="rotator" class="inline-block bg-gradient-to-r from-saffron via-ember to-lilac bg-clip-text text-transparent">root canal.</span>
+              </span>
+            </span>
+          </h1>
+
+          <p class="reveal mt-7 max-w-xl text-lg leading-relaxed text-cream/75">
+            Family, cosmetic &amp; restorative dentistry with <strong class="font-semibold text-cream">IV sedation and sleep dentistry</strong> — a highly controlled and monitored medication through an IV, so anxious patients can finally relax. Led by Dr. Kari, DDS.
+          </p>
+
+          <div class="reveal mt-10 flex flex-wrap items-center gap-4">
+            <a href="#appointment" data-magnetic class="group relative inline-flex items-center gap-3 overflow-hidden rounded-2xl bg-cream px-7 py-4 font-bold text-night shadow-2xl shadow-ember/30">
+              <span aria-hidden="true" class="absolute inset-0 animate-shine bg-[linear-gradient(110deg,transparent_35%,rgba(244,185,66,.45)_50%,transparent_65%)] bg-[length:200%_100%]"></span>
+              <span class="relative">Book your comfortable visit</span>
+              <span class="relative grid size-8 place-items-center rounded-xl bg-ember text-white transition group-hover:rotate-45">↗</span>
+            </a>
+            <a href="#sedation" class="inline-flex items-center gap-3 rounded-2xl border border-white/20 px-6 py-4 font-semibold backdrop-blur transition hover:bg-white/10">
+              <span class="grid size-8 place-items-center rounded-full bg-white/10">▶</span>
+              How sedation works
+            </a>
+          </div>
+
+          <!-- trust row -->
+          <div class="reveal mt-12 flex flex-wrap items-center gap-6 text-sm text-cream/70">
+            <div class="flex items-center gap-3">
+              <div class="flex -space-x-2">
+                <span class="grid size-9 place-items-center rounded-full border-2 border-wine bg-ember text-xs font-bold text-white">JH</span>
+                <span class="grid size-9 place-items-center rounded-full border-2 border-wine bg-saffron text-xs font-bold text-night">LJ</span>
+                <span class="grid size-9 place-items-center rounded-full border-2 border-wine bg-lilac text-xs font-bold text-night">AR</span>
+              </div>
+              <span><strong class="text-saffron">★ 4.5</strong> · 18 reviews on Demandforce</span>
+            </div>
+            <span class="hidden h-6 w-px bg-white/15 sm:block"></span>
+            <span>AHCCCS · Health Choice · Care 1st · UHC</span>
+          </div>
+        </div>
+
+        <!-- tooth-masked image with orbit -->
+        <div class="relative mx-auto w-full max-w-md lg:col-span-5">
+          <div data-tilt class="reveal relative aspect-square transition-transform duration-300 ease-out">
+            <!-- orbit rings -->
+            <div aria-hidden="true" class="absolute -inset-8 rounded-full border border-dashed border-white/15 animate-orbit">
+              <span class="absolute -top-2 left-1/2 size-4 rounded-full bg-saffron shadow-[0_0_24px_#f4b942]"></span>
+            </div>
+            <div aria-hidden="true" class="absolute -inset-16 rounded-full border border-white/5 animate-orbit-rev">
+              <span class="absolute bottom-6 left-6 size-3 rounded-full bg-lilac shadow-[0_0_20px_#c9b8f0]"></span>
+            </div>
+
+            <!-- glow behind tooth -->
+            <div aria-hidden="true" class="absolute inset-6 rounded-full bg-gradient-to-br from-lilac/40 via-ember/40 to-saffron/40 blur-3xl"></div>
+
+            <!-- tooth image -->
+            <div class="absolute inset-0 [clip-path:url(#tooth)]">
+              <img src="assets/images/treatment-room.jpg" alt="VIP Dentistry treatment room" class="size-full scale-110 object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-wine/50 via-transparent to-lilac/10"></div>
+            </div>
+
+            <!-- floating glass chips -->
+            <div class="absolute -left-6 top-10 animate-float rounded-2xl border border-white/20 bg-white/10 px-4 py-3 backdrop-blur-xl">
+              <p class="text-[11px] uppercase tracking-wider text-cream/60">Sedation</p>
+              <p class="font-display text-lg font-bold">IV · Oral · Nitrous</p>
+            </div>
+            <div class="absolute -right-4 bottom-16 animate-float-rev rounded-2xl border border-white/20 bg-night/60 px-4 py-3 backdrop-blur-xl">
+              <p class="text-[11px] uppercase tracking-wider text-cream/60">Emergency?</p>
+              <p class="font-display text-lg font-bold text-saffron">Call today</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- scroll cue -->
+      <a href="#calm" class="absolute bottom-28 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-xs uppercase tracking-[.3em] text-cream/60 md:flex">
+        Scroll
+        <span class="flex h-10 w-6 justify-center rounded-full border border-white/30 pt-2"><span class="size-1.5 animate-bounce rounded-full bg-saffron"></span></span>
+      </a>
+    </section>
+
+    <!-- ================= CALM / BREATHE STRIP ================= -->
+    <section id="calm" class="relative -mt-2 py-20">
+      <div class="mx-auto grid max-w-7xl items-center gap-10 px-5 lg:grid-cols-3">
+        <div class="reveal flex items-center gap-6 rounded-[2rem] bg-night p-6 text-cream shadow-2xl lg:col-span-1">
+          <div class="relative grid size-28 shrink-0 place-items-center">
+            <span class="absolute inset-0 animate-breathe rounded-full bg-gradient-to-br from-lilac/60 to-ember/60 blur-md"></span>
+            <span class="absolute inset-3 animate-breathe rounded-full bg-gradient-to-br from-lilac to-ember"></span>
+            <span id="breath-word" class="relative text-sm font-bold text-night">Breathe in</span>
+          </div>
+          <div>
+            <p class="font-display text-xl font-bold">Feeling nervous?</p>
+            <p class="mt-1 text-sm text-cream/65">Breathe with the circle for a moment. Then let us handle the rest — sedation options are here for you.</p>
+          </div>
+        </div>
+
+        <dl class="grid grid-cols-2 gap-4 sm:grid-cols-4 lg:col-span-2">
+          <div class="reveal rounded-[1.75rem] border border-night/5 bg-white p-6 shadow-sm">
+            <dt class="text-xs uppercase tracking-wider text-night/50">Caring since</dt>
+            <dd class="mt-2 font-display text-4xl font-extrabold" data-count="2010" data-plain>0</dd>
+          </div>
+          <div class="reveal rounded-[1.75rem] border border-night/5 bg-white p-6 shadow-sm">
+            <dt class="text-xs uppercase tracking-wider text-night/50">Sedation levels</dt>
+            <dd class="mt-2 font-display text-4xl font-extrabold"><span data-count="3">0</span></dd>
+          </div>
+          <div class="reveal rounded-[1.75rem] border border-night/5 bg-white p-6 shadow-sm">
+            <dt class="text-xs uppercase tracking-wider text-night/50">Towns served</dt>
+            <dd class="mt-2 font-display text-4xl font-extrabold"><span data-count="5">0</span>+</dd>
+          </div>
+          <div class="reveal rounded-[1.75rem] bg-ember p-6 text-white shadow-lg shadow-ember/25">
+            <dt class="text-xs uppercase tracking-wider text-white/70">Rating</dt>
+            <dd class="mt-2 font-display text-4xl font-extrabold">4.5★</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT (live content) ================= -->
+    <section id="about" class="scroll-mt-24 py-20">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-12">
+        <div class="reveal-left relative lg:col-span-5">
+          <div class="overflow-hidden rounded-[2.5rem] shadow-2xl shadow-night/15">
+            <img src="assets/images/dental-exam.jpg" alt="Patient during a dental exam at VIP Family and Sedation Dentistry" class="aspect-[4/5] w-full object-cover" loading="lazy">
+          </div>
+          <div class="absolute -bottom-6 -right-4 animate-float rounded-2xl bg-night px-5 py-4 text-cream shadow-xl sm:-right-8">
+            <p class="text-[11px] uppercase tracking-wider text-cream/60">Led by</p>
+            <p class="font-display text-lg font-bold">Dr. Kari, DDS</p>
+          </div>
+        </div>
+        <div class="lg:col-span-7">
+          <p class="reveal text-sm font-bold uppercase tracking-[.3em] text-ember">About us</p>
+          <h2 class="reveal mt-3 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl">Serving patients <span class="text-night/35">since 2010.</span></h2>
+          <div class="reveal mt-7 space-y-5 text-lg leading-relaxed text-night/70">
+            <p>VIP Family and Sedation Dentistry has been serving patients in the Cottonwood area since 2010. Our dental clinic is made up of highly skilled medical professionals who deeply value your health and wellbeing. We take great pride in providing our community with high quality, patient-centric care and health education.</p>
+            <p>Proactive and preventative measures help keep our community healthier, and we work with that idea in mind. We have the wellness services you'd like when you're feeling fine, and the emergency services you need when illness or injury strikes. Come in for a check-up.</p>
+            <p>Dr. Kari, DDS strives to continually provide comprehensive, individualized care — treating every patient with respect, dignity, and concern. We would like to take this opportunity to welcome you to our office; we look forward to serving you and your family with all of your dentistry needs.</p>
+          </div>
+          <div class="reveal mt-8 flex flex-wrap gap-3 text-sm font-semibold">
+            <span class="rounded-full bg-white px-4 py-2 shadow-sm">🦷 Family, cosmetic &amp; restorative</span>
+            <span class="rounded-full bg-white px-4 py-2 shadow-sm">😴 Sedation &amp; sleep dentistry</span>
+            <span class="rounded-full bg-white px-4 py-2 shadow-sm">🚨 Emergency care</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TREATMENTS : interactive tabs ================= -->
+    <section id="treatments" class="scroll-mt-24 py-20">
+      <div class="mx-auto max-w-7xl px-5">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <p class="reveal text-sm font-bold uppercase tracking-[.3em] text-ember">VIP Dental Treatments</p>
+            <h2 class="reveal mt-3 max-w-2xl font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl">Complete care, <span class="text-night/35">one calm place.</span></h2>
+          </div>
+          <a href="#appointment" class="reveal rounded-2xl border border-night/15 px-6 py-3 font-semibold transition hover:bg-night hover:text-cream">Book a treatment →</a>
+        </div>
+
+        <div class="mt-14 grid gap-6 lg:grid-cols-12">
+          <!-- tab list -->
+          <div role="tablist" aria-label="Treatments" class="reveal-left flex gap-2 overflow-x-auto pb-2 lg:col-span-5 lg:flex-col lg:overflow-visible">
+            <button role="tab" data-tab="0" class="tab group flex shrink-0 items-center gap-4 rounded-2xl p-4 text-left transition lg:p-5">
+              <span class="font-display text-sm font-bold opacity-40">01</span>
+              <span class="font-display text-lg font-bold lg:text-2xl">IV Sedation &amp; Sleep</span>
+              <span class="ml-auto hidden transition group-aria-selected:translate-x-1 lg:block">→</span>
+            </button>
+            <button role="tab" data-tab="1" class="tab group flex shrink-0 items-center gap-4 rounded-2xl p-4 text-left transition lg:p-5">
+              <span class="font-display text-sm font-bold opacity-40">02</span>
+              <span class="font-display text-lg font-bold lg:text-2xl">Emergency Dentistry</span>
+              <span class="ml-auto hidden lg:block">→</span>
+            </button>
+            <button role="tab" data-tab="2" class="tab group flex shrink-0 items-center gap-4 rounded-2xl p-4 text-left transition lg:p-5">
+              <span class="font-display text-sm font-bold opacity-40">03</span>
+              <span class="font-display text-lg font-bold lg:text-2xl">Implants &amp; Dentures</span>
+              <span class="ml-auto hidden lg:block">→</span>
+            </button>
+            <button role="tab" data-tab="3" class="tab group flex shrink-0 items-center gap-4 rounded-2xl p-4 text-left transition lg:p-5">
+              <span class="font-display text-sm font-bold opacity-40">04</span>
+              <span class="font-display text-lg font-bold lg:text-2xl">Root Canals</span>
+              <span class="ml-auto hidden lg:block">→</span>
+            </button>
+            <button role="tab" data-tab="4" class="tab group flex shrink-0 items-center gap-4 rounded-2xl p-4 text-left transition lg:p-5">
+              <span class="font-display text-sm font-bold opacity-40">05</span>
+              <span class="font-display text-lg font-bold lg:text-2xl">Oral Surgery</span>
+              <span class="ml-auto hidden lg:block">→</span>
+            </button>
+            <button role="tab" data-tab="5" class="tab group flex shrink-0 items-center gap-4 rounded-2xl p-4 text-left transition lg:p-5">
+              <span class="font-display text-sm font-bold opacity-40">06</span>
+              <span class="font-display text-lg font-bold lg:text-2xl">Cosmetic &amp; Hygiene</span>
+              <span class="ml-auto hidden lg:block">→</span>
+            </button>
+          </div>
+
+          <!-- panel -->
+          <div class="reveal relative min-h-[30rem] overflow-hidden rounded-[2.5rem] bg-night text-cream lg:col-span-7">
+            <img id="tab-img" src="" alt="" class="absolute inset-0 size-full object-cover opacity-50 transition duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-night via-night/70 to-night/10"></div>
+            <div id="tab-panel" role="tabpanel" class="relative flex h-full min-h-[30rem] flex-col justify-end p-8 transition duration-500 sm:p-12">
+              <img id="tab-icon" src="" alt="" class="mb-6 size-16 rounded-2xl bg-white/90 p-2.5">
+              <h3 id="tab-title" class="font-display text-3xl font-extrabold sm:text-4xl"></h3>
+              <p id="tab-text" class="mt-4 max-w-lg text-cream/75"></p>
+              <ul id="tab-list" class="mt-6 flex flex-wrap gap-2"></ul>
+              <a href="#appointment" class="mt-8 inline-flex w-fit items-center gap-2 rounded-2xl bg-saffron px-6 py-3 font-bold text-night transition hover:-translate-y-0.5">Book this treatment →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SEDATION LEVELS ================= -->
+    <section id="sedation" class="relative scroll-mt-24 overflow-hidden bg-shell py-24">
+      <div aria-hidden="true" class="absolute -right-32 top-10 size-96 rounded-full bg-lilac/40 blur-3xl animate-float"></div>
+      <div aria-hidden="true" class="absolute -left-32 bottom-0 size-96 rounded-full bg-saffron/30 blur-3xl animate-float-rev"></div>
+      <div class="relative mx-auto max-w-7xl px-5">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="reveal text-sm font-bold uppercase tracking-[.3em] text-ember">Comfort options</p>
+          <h2 class="reveal mt-3 font-display text-4xl font-extrabold tracking-tight sm:text-6xl">Choose your level of calm</h2>
+          <p class="reveal mt-5 text-lg text-night/65">Every patient is different. Dr. Kari will help you decide which option is right for your treatment and health history.</p>
+        </div>
+
+        <div class="mt-16 grid gap-6 md:grid-cols-3">
+          <article class="reveal group relative rounded-[2rem] border border-white bg-white/60 p-8 backdrop-blur-xl transition duration-500 hover:-translate-y-2 hover:shadow-2xl">
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-lilac/40 px-3 py-1 text-xs font-bold uppercase tracking-wider">Light</span>
+              <div class="flex gap-1"><span class="h-2 w-6 rounded-full bg-lilac"></span><span class="h-2 w-6 rounded-full bg-night/10"></span><span class="h-2 w-6 rounded-full bg-night/10"></span></div>
+            </div>
+            <h3 class="mt-8 font-display text-3xl font-extrabold">Nitrous Oxide</h3>
+            <p class="mt-3 text-night/65">Often called "laughing gas" — a gentle, light option to take the edge off during routine visits.</p>
+          </article>
+          <article class="reveal group relative rounded-[2rem] border border-white bg-white/60 p-8 backdrop-blur-xl transition duration-500 hover:-translate-y-2 hover:shadow-2xl">
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-saffron/40 px-3 py-1 text-xs font-bold uppercase tracking-wider">Moderate</span>
+              <div class="flex gap-1"><span class="h-2 w-6 rounded-full bg-saffron"></span><span class="h-2 w-6 rounded-full bg-saffron"></span><span class="h-2 w-6 rounded-full bg-night/10"></span></div>
+            </div>
+            <h3 class="mt-8 font-display text-3xl font-extrabold">Oral Conscious Sedation</h3>
+            <p class="mt-3 text-night/65">Medication taken by mouth before your appointment to help you feel deeply relaxed.</p>
+          </article>
+          <article class="reveal group relative overflow-hidden rounded-[2rem] bg-night p-8 text-cream transition duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-ember/30">
+            <div aria-hidden="true" class="absolute -right-10 -top-10 size-48 rounded-full bg-ember/40 blur-2xl transition duration-700 group-hover:scale-150"></div>
+            <div class="relative flex items-center justify-between">
+              <span class="rounded-full bg-ember px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">Deepest · Our specialty</span>
+              <div class="flex gap-1"><span class="h-2 w-6 rounded-full bg-ember"></span><span class="h-2 w-6 rounded-full bg-ember"></span><span class="h-2 w-6 rounded-full bg-ember"></span></div>
+            </div>
+            <h3 class="relative mt-8 font-display text-3xl font-extrabold">IV Sedation &amp; Sleep Dentistry</h3>
+            <p class="relative mt-3 text-cream/70">A highly controlled and monitored medication through an IV. Ideal for strong anxiety, longer treatments, or completing several procedures in one visit.</p>
+          </article>
+        </div>
+
+        <!-- sedation detail (live content) -->
+        <div class="mt-12 grid items-center gap-8 overflow-hidden rounded-[2.5rem] bg-white/70 p-4 backdrop-blur-xl lg:grid-cols-2">
+          <img src="assets/images/sedation-treatment.jpg" alt="Dentist treating a relaxed patient" class="reveal h-72 w-full rounded-[2rem] object-cover lg:h-full" loading="lazy">
+          <div class="reveal p-4 sm:p-8">
+            <h3 class="font-display text-3xl font-extrabold">Sleep through your dental treatment</h3>
+            <p class="mt-4 text-night/70">Sedation dentistry is for people that have fear or anxiety of being at the dentist, or have a hard time sitting for long periods of time. You will be so relaxed, you won't even remember the visit — and in one appointment we can finish all of the dental work at once.</p>
+            <p class="mt-4 text-night/70">Our board-certified sedation dentist has 20 years of experience helping people across Northern Arizona overcome their fear of the dentist. Using the latest technologies in sedation dentistry, we customize each patient's sedation to reach the highest level of comfort possible.</p>
+            <a href="#appointment" class="mt-6 inline-flex items-center gap-2 rounded-2xl bg-night px-6 py-3 font-bold text-cream transition hover:-translate-y-0.5">Book now →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY STRIP ================= -->
+    <section class="py-20">
+      <div class="mx-auto grid max-w-7xl gap-5 px-5 md:grid-cols-12">
+        <figure class="reveal group relative overflow-hidden rounded-[2rem] md:col-span-7 md:row-span-2">
+          <img src="assets/images/office.jpg" alt="VIP Dentistry office" class="size-full min-h-80 object-cover transition duration-[1.4s] group-hover:scale-105">
+          <figcaption class="absolute bottom-5 left-5 rounded-2xl bg-white/80 px-4 py-2 text-sm font-semibold backdrop-blur">Our Cottonwood office</figcaption>
+        </figure>
+        <div class="reveal rounded-[2rem] bg-ember p-8 text-white md:col-span-5">
+          <p class="font-display text-5xl font-extrabold">Since 2010</p>
+          <p class="mt-3 text-white/85">Serving patients across the Verde Valley, Sedona, Flagstaff and Prescott — right on Main Street, near Verde Valley Medical Center.</p>
+        </div>
+        <figure class="reveal group relative overflow-hidden rounded-[2rem] md:col-span-5">
+          <img src="assets/images/dentist-examining-patient.jpg" alt="Dentist examining a patient" class="h-64 w-full object-cover transition duration-[1.4s] group-hover:scale-105">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+    <section id="reviews" class="relative scroll-mt-24 overflow-hidden bg-night py-24 text-cream">
+      <div aria-hidden="true" class="absolute left-1/4 top-0 size-[30rem] rounded-full bg-plum blur-3xl"></div>
+      <div aria-hidden="true" class="absolute -right-20 bottom-0 size-96 rounded-full bg-ember/25 blur-3xl animate-float"></div>
+
+      <div class="relative mx-auto max-w-7xl px-5">
+        <div class="grid items-end gap-10 lg:grid-cols-2">
+          <div>
+            <p class="reveal text-sm font-bold uppercase tracking-[.3em] text-saffron">Patient stories</p>
+            <h2 class="reveal mt-3 font-display text-4xl font-extrabold tracking-tight sm:text-6xl">Anxious in. <span class="bg-gradient-to-r from-saffron to-ember bg-clip-text text-transparent">Smiling out.</span></h2>
+          </div>
+          <!-- rating summary -->
+          <div class="reveal flex flex-wrap items-center gap-6 rounded-[2rem] border border-white/10 bg-white/5 p-6 backdrop-blur-xl lg:justify-self-end">
+            <div>
+              <p class="font-display text-6xl font-extrabold leading-none">4.5</p>
+              <p class="mt-1 text-saffron">★★★★<span class="text-saffron/40">★</span></p>
+            </div>
+            <div class="space-y-1.5 text-xs text-cream/60">
+              <p>18 verified reviews · Demandforce</p>
+              <div class="flex items-center gap-2"><span class="w-3">5</span><span class="h-1.5 w-40 overflow-hidden rounded-full bg-white/10"><span data-bar="85" class="block h-full w-0 rounded-full bg-saffron transition-all duration-[1.5s]"></span></span></div>
+              <div class="flex items-center gap-2"><span class="w-3">4</span><span class="h-1.5 w-40 overflow-hidden rounded-full bg-white/10"><span data-bar="5" class="block h-full w-0 rounded-full bg-saffron transition-all duration-[1.5s]"></span></span></div>
+              <div class="flex items-center gap-2"><span class="w-3">3</span><span class="h-1.5 w-40 overflow-hidden rounded-full bg-white/10"><span data-bar="3" class="block h-full w-0 rounded-full bg-saffron transition-all duration-[1.5s]"></span></span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- review slider -->
+        <div class="reveal relative mt-14">
+          <div id="review-track" class="flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth pb-6 [scrollbar-width:none]">
+            <figure class="w-[85%] shrink-0 snap-start rounded-[2rem] border border-saffron/30 bg-white/10 p-8 backdrop-blur-xl transition duration-500 hover:border-saffron/60 sm:w-[46%] lg:w-[32%]">
+              <p class="text-saffron">★★★★★</p>
+              <blockquote class="mt-5 text-lg leading-relaxed">“I've been here twice and have had wonderful experiences both times. The staff is <span class="text-saffron">so sweet and kind</span>, Dr. Kari's assistant even held my hand through the numbing injections. Dr. Kari is fantastic! And this is all coming from someone who is utterly terrified of the dentist. <span class="font-semibold text-saffron">HIGHLY recommend.</span>”</blockquote>
+              <figcaption class="mt-8 flex items-center gap-3">
+                <span class="grid size-11 place-items-center rounded-full bg-lilac font-bold text-night">AR</span>
+                <span><span class="block font-semibold">Amanda Rosset-Ralph</span><span class="block text-xs text-cream/50">Patient review</span></span>
+              </figcaption>
+            </figure>
+            <figure class="w-[85%] shrink-0 snap-start rounded-[2rem] border border-white/10 bg-white/[.06] p-8 backdrop-blur-xl transition duration-500 hover:border-saffron/40 hover:bg-white/10 sm:w-[46%] lg:w-[32%]">
+              <p class="text-saffron">★★★★★</p>
+              <blockquote class="mt-5 font-display text-2xl font-semibold leading-snug">“The staff was friendly and the doctor was thorough and explained everything.”</blockquote>
+              <figcaption class="mt-8 flex items-center gap-3">
+                <span class="grid size-11 place-items-center rounded-full bg-ember font-bold">JH</span>
+                <span><span class="block font-semibold">James H.</span><span class="block text-xs text-cream/50">Verified patient · Demandforce</span></span>
+              </figcaption>
+            </figure>
+            
+            <figure class="w-[85%] shrink-0 snap-start rounded-[2rem] border border-white/10 bg-white/[.06] p-8 backdrop-blur-xl transition duration-500 hover:border-saffron/40 hover:bg-white/10 sm:w-[46%] lg:w-[32%]">
+              <p class="text-saffron">★★★★★</p>
+              <blockquote class="mt-5 font-display text-2xl font-semibold leading-snug">“…Dr. Kari is <span class="text-saffron">very kind and competent</span>…”</blockquote>
+              <p class="mt-3 text-sm text-cream/55">A family visit for a son with special needs.</p>
+              <figcaption class="mt-8 flex items-center gap-3">
+                <span class="grid size-11 place-items-center rounded-full bg-saffron font-bold text-night">LJ</span>
+                <span><span class="block font-semibold">Louisa J.</span><span class="block text-xs text-cream/50">Verified patient · Demandforce</span></span>
+              </figcaption>
+            </figure>
+            <figure class="w-[85%] shrink-0 snap-start rounded-[2rem] border border-white/10 bg-white/[.06] p-8 backdrop-blur-xl transition duration-500 hover:border-saffron/40 hover:bg-white/10 sm:w-[46%] lg:w-[32%]">
+              <p class="text-saffron">★★★★★</p>
+              <blockquote class="mt-5 font-display text-2xl font-semibold leading-snug">“…<span class="text-saffron">extremely fast</span>…”</blockquote>
+              <p class="mt-3 text-sm text-cream/55">Happy with how quickly the surgery went.</p>
+              <figcaption class="mt-8 flex items-center gap-3">
+                <span class="grid size-11 place-items-center rounded-full bg-plum font-bold">KF</span>
+                <span><span class="block font-semibold">Keny F.</span><span class="block text-xs text-cream/50">Verified patient · Demandforce</span></span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="mt-4 flex items-center justify-between">
+            <div id="review-dots" class="flex gap-2"></div>
+            <div class="flex gap-2">
+              <button id="rev-prev" class="grid size-12 place-items-center rounded-2xl border border-white/15 transition hover:bg-white/10" aria-label="Previous review">←</button>
+              <button id="rev-next" class="grid size-12 place-items-center rounded-2xl bg-saffron font-bold text-night transition hover:-translate-y-0.5" aria-label="Next review">→</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal mt-12 flex flex-wrap items-center gap-3 border-t border-white/10 pt-8 text-sm">
+          <span class="text-cream/60">Share your experience:</span>
+          <a href="https://www.yelp.com/biz/vip-family-and-sedation-dentistry-pllc-cottonwood" target="_blank" rel="noopener" class="rounded-xl border border-white/15 px-4 py-2 transition hover:bg-white/10">Yelp</a>
+          <a href="https://www.facebook.com/vipdentistryaz" target="_blank" rel="noopener" class="rounded-xl border border-white/15 px-4 py-2 transition hover:bg-white/10">Facebook</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=VIP+Family+and+Sedation+Dentistry+830+S+Main+St+Cottonwood+AZ" target="_blank" rel="noopener" class="rounded-xl border border-white/15 px-4 py-2 transition hover:bg-white/10">Google</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= APPOINTMENT ================= -->
+    <section id="appointment" class="relative overflow-hidden py-24">
+      <div aria-hidden="true" class="absolute -left-40 top-20 size-[34rem] rounded-full bg-lilac/40 blur-3xl animate-float"></div>
+      <div aria-hidden="true" class="absolute -right-40 bottom-10 size-[30rem] rounded-full bg-saffron/30 blur-3xl animate-float-rev"></div>
+
+      <div class="relative mx-auto max-w-7xl px-5">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="reveal text-sm font-bold uppercase tracking-[.3em] text-ember">Book a visit</p>
+          <h2 class="reveal mt-3 font-display text-4xl font-extrabold tracking-tight sm:text-6xl">Your VIP pass, in 60 seconds</h2>
+          <p class="reveal mt-5 text-lg text-night/65">Pick your day and time, tell us how you feel about dental visits, and our team will contact you to confirm.</p>
+        </div>
+
+        <div class="mt-14 grid gap-6 lg:grid-cols-12">
+          <!-- FORM -->
+          <form id="appt-form" class="reveal rounded-[2.5rem] border border-white bg-white/70 p-6 shadow-2xl shadow-night/10 backdrop-blur-2xl sm:p-10 lg:col-span-8" novalidate>
+            <!-- stepper -->
+            <ol class="mb-10 grid grid-cols-3 gap-3 text-sm font-semibold">
+              <li data-pill="1" class="pill relative rounded-2xl p-3 text-center transition"><span class="block text-xs opacity-60">Step 1</span>You</li>
+              <li data-pill="2" class="pill relative rounded-2xl p-3 text-center transition"><span class="block text-xs opacity-60">Step 2</span>Treatment</li>
+              <li data-pill="3" class="pill relative rounded-2xl p-3 text-center transition"><span class="block text-xs opacity-60">Step 3</span>Day &amp; Time</li>
+            </ol>
+
+            <!-- STEP 1 -->
+            <div data-step="1" class="space-y-5">
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div class="relative">
+                  <input id="f-name" name="fullname" type="text" placeholder=" " required class="peer w-full rounded-2xl border-2 border-night/10 bg-white px-5 pb-3 pt-6 outline-none transition focus:border-ember">
+                  <label for="f-name" class="pointer-events-none absolute left-5 top-4 text-night/50 transition-all peer-focus:top-2 peer-focus:text-xs peer-focus:text-ember peer-[:not(:placeholder-shown)]:top-2 peer-[:not(:placeholder-shown)]:text-xs">Full name *</label>
+                </div>
+                <div class="relative">
+                  <input id="f-phone" name="phone" type="tel" placeholder=" " required class="peer w-full rounded-2xl border-2 border-night/10 bg-white px-5 pb-3 pt-6 outline-none transition focus:border-ember">
+                  <label for="f-phone" class="pointer-events-none absolute left-5 top-4 text-night/50 transition-all peer-focus:top-2 peer-focus:text-xs peer-focus:text-ember peer-[:not(:placeholder-shown)]:top-2 peer-[:not(:placeholder-shown)]:text-xs">Phone *</label>
+                </div>
+              </div>
+              <div class="relative">
+                <input id="f-email" name="email" type="email" placeholder=" " class="peer w-full rounded-2xl border-2 border-night/10 bg-white px-5 pb-3 pt-6 outline-none transition focus:border-ember">
+                <label for="f-email" class="pointer-events-none absolute left-5 top-4 text-night/50 transition-all peer-focus:top-2 peer-focus:text-xs peer-focus:text-ember peer-[:not(:placeholder-shown)]:top-2 peer-[:not(:placeholder-shown)]:text-xs">Email (optional)</label>
+              </div>
+              <div class="grid gap-3 sm:grid-cols-2">
+                <label class="cursor-pointer"><input type="radio" name="patient" value="New patient" class="peer sr-only" checked><span class="flex items-center gap-3 rounded-2xl border-2 border-night/10 bg-white p-4 transition peer-checked:border-night peer-checked:bg-night peer-checked:text-cream"><span class="text-2xl">👋</span><span><span class="block font-semibold">New patient</span><span class="block text-xs opacity-60">First time at VIP</span></span></span></label>
+                <label class="cursor-pointer"><input type="radio" name="patient" value="Returning patient" class="peer sr-only"><span class="flex items-center gap-3 rounded-2xl border-2 border-night/10 bg-white p-4 transition peer-checked:border-night peer-checked:bg-night peer-checked:text-cream"><span class="text-2xl">🤝</span><span><span class="block font-semibold">Returning patient</span><span class="block text-xs opacity-60">Welcome back</span></span></span></label>
+              </div>
+              <label class="block">
+                <span class="text-sm font-semibold">Insurance</span>
+                <select name="insurance" class="mt-2 w-full rounded-2xl border-2 border-night/10 bg-white px-5 py-4 outline-none transition focus:border-ember">
+                  <option>AHCCCS</option><option>Health Choice</option><option>Care 1st</option><option>UnitedHealthcare</option><option>Other / Self-pay</option>
+                </select>
+              </label>
+            </div>
+
+            <!-- STEP 2 -->
+            <div data-step="2" class="hidden space-y-8">
+              <fieldset>
+                <legend class="text-sm font-semibold">What do you need?</legend>
+                <div class="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+                  <label class="cursor-pointer"><input type="radio" name="service" value="Check-up & Cleaning" class="peer sr-only"><span class="block h-full rounded-2xl border-2 border-night/10 bg-white p-4 transition hover:-translate-y-0.5 peer-checked:border-ember peer-checked:bg-ember/10"><span class="text-2xl">🪥</span><span class="mt-2 block font-semibold">Check-up &amp; Cleaning</span></span></label>
+                  <label class="cursor-pointer"><input type="radio" name="service" value="IV Sedation" class="peer sr-only"><span class="block h-full rounded-2xl border-2 border-night/10 bg-white p-4 transition hover:-translate-y-0.5 peer-checked:border-ember peer-checked:bg-ember/10"><span class="text-2xl">😴</span><span class="mt-2 block font-semibold">Sedation Visit</span></span></label>
+                  <label class="cursor-pointer"><input type="radio" name="service" value="Emergency" class="peer sr-only"><span class="block h-full rounded-2xl border-2 border-night/10 bg-white p-4 transition hover:-translate-y-0.5 peer-checked:border-ember peer-checked:bg-ember/10"><span class="text-2xl">🚨</span><span class="mt-2 block font-semibold">Emergency</span></span></label>
+                  <label class="cursor-pointer"><input type="radio" name="service" value="Implants & Dentures" class="peer sr-only"><span class="block h-full rounded-2xl border-2 border-night/10 bg-white p-4 transition hover:-translate-y-0.5 peer-checked:border-ember peer-checked:bg-ember/10"><span class="text-2xl">🦷</span><span class="mt-2 block font-semibold">Implants &amp; Dentures</span></span></label>
+                  <label class="cursor-pointer"><input type="radio" name="service" value="Root Canal" class="peer sr-only"><span class="block h-full rounded-2xl border-2 border-night/10 bg-white p-4 transition hover:-translate-y-0.5 peer-checked:border-ember peer-checked:bg-ember/10"><span class="text-2xl">🩺</span><span class="mt-2 block font-semibold">Root Canal</span></span></label>
+                  <label class="cursor-pointer"><input type="radio" name="service" value="Oral Surgery" class="peer sr-only"><span class="block h-full rounded-2xl border-2 border-night/10 bg-white p-4 transition hover:-translate-y-0.5 peer-checked:border-ember peer-checked:bg-ember/10"><span class="text-2xl">⚕️</span><span class="mt-2 block font-semibold">Oral Surgery / Wisdom</span></span></label>
+                </div>
+              </fieldset>
+
+              <!-- comfort meter -->
+              <div class="rounded-3xl bg-shell p-6">
+                <div class="flex items-center justify-between">
+                  <label for="comfort" class="text-sm font-semibold">How do you feel about dental visits?</label>
+                  <span id="comfort-emoji" class="text-3xl transition">🙂</span>
+                </div>
+                <input id="comfort" name="comfort" type="range" min="1" max="5" value="2" class="mt-4 w-full accent-ember">
+                <div class="mt-1 flex justify-between text-xs text-night/50"><span>Totally relaxed</span><span>Very anxious</span></div>
+                <p id="comfort-tip" class="mt-4 rounded-2xl bg-white px-4 py-3 text-sm"></p>
+              </div>
+            </div>
+
+            <!-- STEP 3 -->
+            <div data-step="3" class="hidden space-y-8">
+              <div class="grid gap-8 md:grid-cols-2">
+                <!-- calendar -->
+                <div>
+                  <div class="flex items-center justify-between">
+                    <p id="cal-month" class="font-display text-xl font-bold"></p>
+                    <div class="flex gap-2">
+                      <button type="button" id="cal-prev" class="grid size-9 place-items-center rounded-xl bg-night/5 transition hover:bg-night/10" aria-label="Previous month">‹</button>
+                      <button type="button" id="cal-next" class="grid size-9 place-items-center rounded-xl bg-night/5 transition hover:bg-night/10" aria-label="Next month">›</button>
+                    </div>
+                  </div>
+                  <div class="mt-4 grid grid-cols-7 text-center text-xs font-semibold text-night/40">
+                    <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+                  </div>
+                  <div id="cal-grid" class="mt-2 grid grid-cols-7 gap-1.5"></div>
+                  <p class="mt-3 flex flex-wrap gap-4 text-xs text-night/55">
+                    <span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-saffron"></span>Sat · by appointment</span>
+                    <span class="flex items-center gap-1.5"><span class="size-2 rounded-full bg-night/20"></span>Sun · closed</span>
+                  </p>
+                </div>
+                <!-- times -->
+                <div>
+                  <div class="flex rounded-2xl bg-night/5 p-1 text-sm font-semibold">
+                    <button type="button" data-period="am" class="period flex-1 rounded-xl py-2.5 transition">☀️ Morning</button>
+                    <button type="button" data-period="pm" class="period flex-1 rounded-xl py-2.5 transition">🌤 Afternoon</button>
+                  </div>
+                  <div id="slots" class="mt-4 grid grid-cols-3 gap-2"></div>
+                  <p id="slot-hint" class="mt-4 text-sm text-night/50">Select a day first.</p>
+                </div>
+              </div>
+              <label class="block">
+                <span class="text-sm font-semibold">Anything we should know?</span>
+                <textarea name="notes" rows="3" placeholder="e.g. tooth pain on the lower left, would like to talk about IV sedation" class="mt-2 w-full resize-none rounded-2xl border-2 border-night/10 bg-white px-5 py-4 outline-none transition focus:border-ember"></textarea>
+              </label>
+            </div>
+
+            <!-- RESULT -->
+            <div data-step="4" class="hidden py-6 text-center">
+              <div class="relative mx-auto size-24">
+                <svg viewBox="0 0 52 52" class="size-24"><circle cx="26" cy="26" r="24" fill="none" stroke="#e2725b" stroke-width="3" stroke-dasharray="151" stroke-dashoffset="151" class="animate-dash"/><path d="M15 27l7 7 15-15" fill="none" stroke="#1a0d13" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="40" stroke-dashoffset="40" class="animate-dash [animation-delay:.6s]"/></svg>
+              </div>
+              <h3 class="mt-6 font-display text-4xl font-extrabold">Your request is ready</h3>
+              <p class="mx-auto mt-3 max-w-md text-night/60">This is a request, not a confirmed booking. Send it to our office, or call us, and the team will confirm your time.</p>
+              <div class="mt-8 flex flex-wrap justify-center gap-3">
+                <a id="mailto-link" href="#" class="rounded-2xl bg-night px-7 py-4 font-bold text-cream transition hover:-translate-y-0.5">✉ Send request by email</a>
+                <a href="tel:+19286345566" class="rounded-2xl border-2 border-night/10 px-7 py-4 font-bold transition hover:bg-white">☎ (928) 634-5566</a>
+              </div>
+              <button type="button" id="restart" class="mt-6 text-sm font-semibold text-ember underline underline-offset-4">Start over</button>
+            </div>
+
+            <p id="form-err" class="mt-6 hidden rounded-2xl bg-ember/10 px-4 py-3 text-sm font-medium text-ember-dark"></p>
+
+            <!-- nav buttons -->
+            <div id="form-nav" class="mt-10 flex gap-3">
+              <button type="button" id="btn-back" class="invisible rounded-2xl border-2 border-night/10 px-6 py-4 font-bold transition hover:bg-white">← Back</button>
+              <button type="button" id="btn-next" class="group flex flex-1 items-center justify-center gap-2 rounded-2xl bg-night py-4 font-bold text-cream shadow-xl shadow-night/20 transition hover:-translate-y-0.5">
+                <span id="btn-next-label">Continue</span>
+                <span class="transition group-hover:translate-x-1">→</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- LIVE TICKET -->
+          <aside class="reveal lg:col-span-4">
+            <div class="sticky top-28 space-y-5">
+              <div class="relative overflow-hidden rounded-[2rem] bg-night text-cream shadow-2xl">
+                <div aria-hidden="true" class="absolute -right-12 -top-12 size-40 rounded-full bg-ember/50 blur-2xl"></div>
+                <div class="relative p-7">
+                  <div class="flex items-center justify-between">
+                    <p class="text-xs font-bold uppercase tracking-[.3em] text-saffron">VIP Pass</p>
+                    <img src="assets/images/logo.png" alt="" class="h-9 rounded-lg bg-white p-1">
+                  </div>
+                  <p id="t-name" class="mt-6 font-display text-2xl font-extrabold">Your name</p>
+                  <p id="t-patient" class="text-sm text-cream/60">New patient</p>
+                </div>
+                <!-- perforation -->
+                <div class="relative flex items-center">
+                  <span class="-ml-4 size-8 rounded-full bg-cream"></span>
+                  <span class="flex-1 border-t-2 border-dashed border-white/15"></span>
+                  <span class="-mr-4 size-8 rounded-full bg-cream"></span>
+                </div>
+                <dl class="relative grid grid-cols-2 gap-5 p-7 text-sm">
+                  <div><dt class="text-xs text-cream/50">Treatment</dt><dd id="t-service" class="font-semibold">—</dd></div>
+                  <div><dt class="text-xs text-cream/50">Comfort</dt><dd id="t-comfort" class="font-semibold">—</dd></div>
+                  <div><dt class="text-xs text-cream/50">Date</dt><dd id="t-date" class="font-semibold">—</dd></div>
+                  <div><dt class="text-xs text-cream/50">Time</dt><dd id="t-time" class="font-semibold">—</dd></div>
+                  <div class="col-span-2"><dt class="text-xs text-cream/50">Location</dt><dd class="font-semibold">830 S Main St, Suite 1D, Cottonwood</dd></div>
+                </dl>
+              </div>
+
+              <div class="rounded-[2rem] border border-white bg-white/70 p-6 backdrop-blur">
+                <p class="font-display text-lg font-bold">Office hours</p>
+                <ul class="mt-3 space-y-2 text-sm">
+                  <li class="flex justify-between"><span class="text-night/60">Mon – Fri</span><span class="font-semibold">8:00am – 5:00pm</span></li>
+                  <li class="flex justify-between"><span class="text-night/60">Saturday</span><span class="font-semibold">By appointment</span></li>
+                  <li class="flex justify-between"><span class="text-night/60">Sunday</span><span class="font-semibold text-ember">Closed</span></li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INSURANCE MARQUEE ================= -->
+    <section aria-label="Insurance and areas" class="overflow-hidden border-y border-night/10 bg-shell py-6">
+      <div class="flex w-max animate-marquee gap-10 whitespace-nowrap font-display text-2xl font-bold text-night/70">
+        <span>AHCCCS</span><span class="text-ember">✺</span><span>Health Choice</span><span class="text-ember">✺</span><span>Care 1st</span><span class="text-ember">✺</span><span>UnitedHealthcare</span><span class="text-ember">✺</span><span>Cottonwood</span><span class="text-ember">✺</span><span>Sedona</span><span class="text-ember">✺</span><span>Flagstaff</span><span class="text-ember">✺</span><span>Prescott</span><span class="text-ember">✺</span><span>Verde Valley</span><span class="text-ember">✺</span>
+        <span>AHCCCS</span><span class="text-ember">✺</span><span>Health Choice</span><span class="text-ember">✺</span><span>Care 1st</span><span class="text-ember">✺</span><span>UnitedHealthcare</span><span class="text-ember">✺</span><span>Cottonwood</span><span class="text-ember">✺</span><span>Sedona</span><span class="text-ember">✺</span><span>Flagstaff</span><span class="text-ember">✺</span><span>Prescott</span><span class="text-ember">✺</span><span>Verde Valley</span><span class="text-ember">✺</span>
+      </div>
+    </section>
+
+    <!-- ================= PATIENT INFO + FORMS (live content) ================= -->
+    <section id="patient-info" class="scroll-mt-24 py-24">
+      <div class="mx-auto max-w-7xl px-5">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="reveal text-sm font-bold uppercase tracking-[.3em] text-ember">Patient info</p>
+          <h2 class="reveal mt-3 font-display text-4xl font-extrabold tracking-tight sm:text-6xl">Insurance, payment &amp; forms</h2>
+        </div>
+
+        <div class="mt-14 grid gap-6 lg:grid-cols-3">
+          <article class="reveal rounded-[2rem] bg-white p-8 shadow-sm">
+            <span class="grid size-12 place-items-center rounded-2xl bg-lilac/40 text-2xl">🛡️</span>
+            <h3 class="mt-6 font-display text-2xl font-extrabold">Accepting your insurance</h3>
+            <p class="mt-3 text-night/65">We see AHCCCS, Health Choice, Care 1st and United Health Care (UHC). Our staff will do their best to verify your benefits — and as a courtesy, we submit claims to your secondary dental insurance on your behalf.</p>
+          </article>
+          <article class="reveal rounded-[2rem] bg-white p-8 shadow-sm">
+            <span class="grid size-12 place-items-center rounded-2xl bg-saffron/40 text-2xl">💳</span>
+            <h3 class="mt-6 font-display text-2xl font-extrabold">Payment options</h3>
+            <p class="mt-3 text-night/65">We accept all major credit cards, cash and checks (with appropriate identification). Financing is available through our lending partners <strong class="text-night">CareCredit</strong> and <strong class="text-night">LendingClub</strong> — including short-term, interest-free and long-term plans.</p>
+          </article>
+          <article id="forms" class="reveal scroll-mt-28 rounded-[2rem] bg-night p-8 text-cream shadow-xl">
+            <span class="grid size-12 place-items-center rounded-2xl bg-ember text-2xl">📄</span>
+            <h3 class="mt-6 font-display text-2xl font-extrabold">Patient forms</h3>
+            <p class="mt-3 text-cream/70">Fill out your forms before your appointment so you have a quick, speedy visit.</p>
+            <div class="mt-6 grid gap-3">
+              <a href="assets/forms/patient-form.pdf" target="_blank" rel="noopener" download class="flex items-center justify-between rounded-2xl bg-white/10 px-5 py-4 font-semibold transition hover:bg-saffron hover:text-night"><span>Patient Form</span><span>↓ PDF</span></a>
+              <a href="assets/forms/general-anesthesia-form.pdf" target="_blank" rel="noopener" download class="flex items-center justify-between rounded-2xl bg-white/10 px-5 py-4 font-semibold transition hover:bg-saffron hover:text-night"><span>General Anesthesia Form</span><span>↓ PDF</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="pb-24">
+      <div class="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-12">
+        <div class="lg:col-span-4">
+          <p class="reveal text-sm font-bold uppercase tracking-[.3em] text-ember">FAQ</p>
+          <h2 class="reveal mt-3 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">Good questions</h2>
+          <p class="reveal mt-4 text-night/60">Can't find your answer? Call (928) 634-5566.</p>
+        </div>
+        <div class="space-y-3 lg:col-span-8">
+          <details class="reveal group rounded-3xl border border-night/5 bg-white p-6 transition open:shadow-xl">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">What is IV sedation?<span class="grid size-9 shrink-0 place-items-center rounded-xl bg-night/5 transition group-open:rotate-45 group-open:bg-ember group-open:text-white">+</span></summary>
+            <p class="mt-4 leading-relaxed text-night/65">IV sedation is a highly controlled and monitored medication given through an IV. It helps you relax deeply during treatment and lets many patients complete several procedures in one visit.</p>
+          </details>
+          <details class="reveal group rounded-3xl border border-night/5 bg-white p-6 transition open:shadow-xl">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">Which sedation options do you offer?<span class="grid size-9 shrink-0 place-items-center rounded-xl bg-night/5 transition group-open:rotate-45 group-open:bg-ember group-open:text-white">+</span></summary>
+            <p class="mt-4 leading-relaxed text-night/65">Nitrous oxide, oral conscious sedation and IV sedation. Dr. Kari will recommend what fits your treatment and health history.</p>
+          </details>
+          <details class="reveal group rounded-3xl border border-night/5 bg-white p-6 transition open:shadow-xl">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">Do you accept AHCCCS?<span class="grid size-9 shrink-0 place-items-center rounded-xl bg-night/5 transition group-open:rotate-45 group-open:bg-ember group-open:text-white">+</span></summary>
+            <p class="mt-4 leading-relaxed text-night/65">Yes — we accept AHCCCS, Health Choice, Care 1st and UnitedHealthcare. Call us to check your specific coverage.</p>
+          </details>
+          <details class="reveal group rounded-3xl border border-night/5 bg-white p-6 transition open:shadow-xl">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">Do you treat dental emergencies?<span class="grid size-9 shrink-0 place-items-center rounded-xl bg-night/5 transition group-open:rotate-45 group-open:bg-ember group-open:text-white">+</span></summary>
+            <p class="mt-4 leading-relaxed text-night/65">Yes — we are proud to offer emergency dental care and will do our best to see you the very same day. Call (928) 634-5566 as early as you can.</p>
+          </details>
+          <details class="reveal group rounded-3xl border border-night/5 bg-white p-6 transition open:shadow-xl">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">Do you offer financing?<span class="grid size-9 shrink-0 place-items-center rounded-xl bg-night/5 transition group-open:rotate-45 group-open:bg-ember group-open:text-white">+</span></summary>
+            <p class="mt-4 leading-relaxed text-night/65">Yes. Along with credit cards, cash and checks, we offer financing through CareCredit and LendingClub, with short-term interest-free and long-term options.</p>
+          </details>
+          <details class="reveal group rounded-3xl border border-night/5 bg-white p-6 transition open:shadow-xl">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold">Do you see children?<span class="grid size-9 shrink-0 place-items-center rounded-xl bg-night/5 transition group-open:rotate-45 group-open:bg-ember group-open:text-white">+</span></summary>
+            <p class="mt-4 leading-relaxed text-night/65">Yes — we're a family practice and see patients of all ages, including children and patients with special needs.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT + MAP ================= -->
+    <section id="contact" class="scroll-mt-24 pb-24">
+      <div class="mx-auto max-w-7xl px-5">
+        <div class="reveal grid overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-night via-wine to-plum text-cream shadow-2xl lg:grid-cols-2">
+          <div class="relative p-10 sm:p-14">
+            <div aria-hidden="true" class="absolute -left-10 bottom-0 size-60 rounded-full bg-ember/30 blur-3xl"></div>
+            <p class="relative text-sm font-bold uppercase tracking-[.3em] text-saffron">Visit us</p>
+            <h2 class="relative mt-3 font-display text-4xl font-extrabold">Right on Main Street, Cottonwood</h2>
+            <address class="relative mt-8 grid gap-5 not-italic sm:grid-cols-2">
+              <p><span class="block text-xs uppercase tracking-wider text-cream/50">Address</span>830 S Main St, Suite 1D<br>Cottonwood, AZ 86326</p>
+              <p><span class="block text-xs uppercase tracking-wider text-cream/50">Phone</span><a href="tel:+19286345566" class="hover:text-saffron">(928) 634-5566</a></p>
+              <p><span class="block text-xs uppercase tracking-wider text-cream/50">Fax</span>(928) 634-1363</p>
+              <p class="min-w-0"><span class="block text-xs uppercase tracking-wider text-cream/50">Email</span><a href="mailto:vipfamily.sedationdentistry@gmail.com" class="break-all hover:text-saffron">vipfamily.sedationdentistry@gmail.com</a></p>
+            </address>
+            <div class="relative mt-10 flex flex-wrap gap-3">
+              <a href="https://www.google.com/maps/dir/?api=1&destination=830+S+Main+St+Suite+1D+Cottonwood+AZ+86326" target="_blank" rel="noopener" class="rounded-2xl bg-saffron px-6 py-3.5 font-bold text-night transition hover:-translate-y-0.5">Get directions</a>
+              <a href="#appointment" class="rounded-2xl border border-white/20 px-6 py-3.5 font-bold transition hover:bg-white/10">Book online</a>
+            </div>
+          </div>
+          <iframe title="Map to VIP Family and Sedation Dentistry" class="h-96 w-full grayscale-[40%] lg:h-full" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=830+S+Main+St+Suite+1D,+Cottonwood,+AZ+86326&output=embed"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="relative z-10 overflow-hidden bg-night text-cream/70">
+    <div class="mx-auto max-w-7xl px-5 pt-20">
+      <p class="font-display text-[15vw] font-extrabold leading-none tracking-tighter text-white/5 lg:text-[11rem]">VIP Smiles</p>
+      <div class="-mt-6 grid gap-10 pb-14 md:grid-cols-4 lg:-mt-12">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-3">
+            <span class="grid size-12 place-items-center overflow-hidden rounded-xl bg-white p-1"><img src="assets/images/logo.png" alt="VIP Dentistry logo" class="h-full"></span>
+            <span class="font-display text-xl font-extrabold text-cream">VIP Family &amp; Sedation Dentistry</span>
+          </div>
+          <p class="mt-5 max-w-sm text-sm leading-relaxed">Gentle family, cosmetic, restorative and sedation dentistry in Cottonwood, Arizona — serving the Verde Valley since 2010.</p>
+          <div class="mt-6 flex gap-2">
+            <a href="https://www.facebook.com/vipdentistryaz" target="_blank" rel="noopener" class="rounded-xl bg-white/5 px-4 py-2 text-sm transition hover:bg-saffron hover:text-night">Facebook</a>
+            <a href="https://www.instagram.com/vipdentistryaz/" target="_blank" rel="noopener" class="rounded-xl bg-white/5 px-4 py-2 text-sm transition hover:bg-saffron hover:text-night">Instagram</a>
+            <a href="https://www.youtube.com/channel/UC1RsZ4ij6ys9gvs1y_Bq11w" target="_blank" rel="noopener" class="rounded-xl bg-white/5 px-4 py-2 text-sm transition hover:bg-saffron hover:text-night">YouTube</a>
+            <a href="https://www.yelp.com/biz/vip-family-and-sedation-dentistry-pllc-cottonwood" target="_blank" rel="noopener" class="rounded-xl bg-white/5 px-4 py-2 text-sm transition hover:bg-saffron hover:text-night">Yelp</a>
+          </div>
+        </div>
+        <div>
+          <p class="font-display font-bold text-cream">Treatments</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li><a href="#sedation" class="hover:text-saffron">IV Sedation</a></li>
+            <li><a href="#treatments" class="hover:text-saffron">Emergency Dentistry</a></li>
+            <li><a href="#treatments" class="hover:text-saffron">Implants &amp; Dentures</a></li>
+            <li><a href="#treatments" class="hover:text-saffron">Root Canals</a></li>
+            <li><a href="#treatments" class="hover:text-saffron">Oral Surgery</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="font-display font-bold text-cream">Patients</p>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li><a href="#patient-info" class="hover:text-saffron">Patient Info</a></li>
+            <li><a href="#forms" class="hover:text-saffron">Forms</a></li>
+            <li><a href="#patient-info" class="hover:text-saffron">Insurance</a></li>
+            <li><a href="#contact" class="hover:text-saffron">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="flex flex-wrap justify-between gap-3 border-t border-white/10 py-6 text-xs text-cream/40">
+        <p>© <span id="year">2026</span> VIP Family and Sedation Dentistry · Cottonwood, AZ</p>
+        <p>Mon–Fri 8am–5pm · Sat by appointment</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="to-top" class="fixed bottom-6 right-6 z-40 grid size-12 translate-y-24 place-items-center rounded-2xl bg-ember text-white shadow-xl shadow-ember/30 transition duration-500" aria-label="Back to top">↑</a>
+
+  <script>
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* ---------- stars ---------- */
+    (function () {
+      const box = document.getElementById('stars');
+      for (let i = 0; i < 70; i++) {
+        const s = document.createElement('span');
+        const size = Math.random() * 2 + 1;
+        s.className = 'absolute rounded-full bg-white animate-twinkle';
+        s.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;top:${Math.random()*65}%;animation-delay:${Math.random()*3}s`;
+        box.appendChild(s);
+      }
+    })();
+
+    /* ---------- rotating word ---------- */
+    (function () {
+      const words = ['root canal.', 'implants.', 'extractions.', 'wisdom teeth.', 'dental anxiety.'];
+      const el = document.getElementById('rotator');
+      let i = 0;
+      if (!reduce) setInterval(() => {
+        i = (i + 1) % words.length;
+        el.classList.remove('animate-word'); void el.offsetWidth;
+        el.textContent = words[i];
+        el.classList.add('animate-word');
+      }, 2600);
+    })();
+
+    /* ---------- reveal ---------- */
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e, idx) => {
+        if (!e.isIntersecting) return;
+        setTimeout(() => e.target.classList.add('is-in'), (idx % 5) * 90);
+        e.target.querySelectorAll?.('[data-bar]').forEach(b => b.style.width = b.dataset.bar + '%');
+        io.unobserve(e.target);
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal, .reveal-left').forEach(el => io.observe(el));
+
+    /* ---------- counters ---------- */
+    const co = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const el = e.target, end = +el.dataset.count;
+        const startVal = el.hasAttribute('data-plain') ? end - 40 : 0;
+        const t0 = performance.now(), dur = 1600;
+        const tick = (t) => {
+          const p = Math.min((t - t0) / dur, 1), eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.round(startVal + (end - startVal) * eased);
+          if (p < 1) requestAnimationFrame(tick);
+        };
+        reduce ? (el.textContent = end) : requestAnimationFrame(tick);
+        co.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+    document.querySelectorAll('[data-count]').forEach(el => co.observe(el));
+
+    /* ---------- scroll effects: header, progress, parallax, top ---------- */
+    const nav = document.getElementById('nav'), prog = document.getElementById('progress'), toTop = document.getElementById('to-top');
+    const hero = document.getElementById('hero');
+    const layers = document.querySelectorAll('[data-parallax]');
+    function onScroll() {
+      const y = scrollY, past = y > hero.offsetHeight - 120;
+      nav.classList.toggle('nav-solid', y > 40);
+      prog.style.transform = `scaleX(${y / (document.body.scrollHeight - innerHeight)})`;
+      if (!reduce) layers.forEach(l => l.style.transform = `translateY(${y * l.dataset.parallax}px)`);
+      toTop.classList.toggle('translate-y-24', y < 700);
+    }
+    addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+    /* ---------- cursor glow + magnetic + tilt ---------- */
+    const glow = document.getElementById('glow');
+    if (!reduce) {
+      addEventListener('pointermove', e => { glow.style.transform = `translate(${e.clientX - 224}px, ${e.clientY - 224}px)`; });
+      document.querySelectorAll('[data-magnetic]').forEach(b => {
+        b.style.transition = 'transform .25s ease-out';
+        b.addEventListener('pointermove', e => {
+          const r = b.getBoundingClientRect();
+          b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .25}px, ${(e.clientY - r.top - r.height / 2) * .35}px)`;
+        });
+        b.addEventListener('pointerleave', () => b.style.transform = '');
+      });
+      document.querySelectorAll('[data-tilt]').forEach(c => {
+        c.addEventListener('pointermove', e => {
+          const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+          c.style.transform = `perspective(900px) rotateY(${x * 12}deg) rotateX(${-y * 12}deg)`;
+        });
+        c.addEventListener('pointerleave', () => c.style.transform = '');
+      });
+    }
+
+    /* ---------- breathing label ---------- */
+    (function () {
+      const w = document.getElementById('breath-word'); let inhale = true;
+      if (!reduce) setInterval(() => { inhale = !inhale; w.textContent = inhale ? 'Breathe in' : 'Breathe out'; }, 4000);
+    })();
+
+    /* ---------- open status (Arizona time) ---------- */
+    (function () {
+      const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Phoenix' }));
+      const d = now.getDay(), h = now.getHours();
+      const open = d >= 1 && d <= 5 && h >= 8 && h < 17;
+      document.getElementById('open-status').textContent = open ? 'Open now · Cottonwood, AZ · until 5pm' : 'Cottonwood, AZ · Open Mon–Fri 8am–5pm';
+      document.getElementById('status-dot').className = 'size-2 rounded-full ' + (open ? 'bg-emerald-400 shadow-[0_0_12px_#34d399]' : 'bg-saffron');
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+
+    /* ---------- mobile menu ---------- */
+    document.getElementById('menu-btn').addEventListener('click', e => {
+      const m = document.getElementById('mobile-menu');
+      e.currentTarget.setAttribute('aria-expanded', m.classList.toggle('hidden') ? 'false' : 'true');
+    });
+
+    /* ---------- treatment tabs ---------- */
+    const IMG = 'assets/images/';
+    const treatments = [
+      { t: 'IV Sedation & Sleep Dentistry', d: 'For people with fear or anxiety of the dentist, or who have a hard time sitting for long periods. You will be so relaxed it is almost like sleeping through treatment — and we can finish all of your dental work in one appointment.', l: ['IV sedation', 'Oral sedation', 'Nitrous oxide (laughing gas)'], img: IMG + 'sedation-patient.jpg', icon: IMG + 'icon-anesthetic.png' },
+      { t: 'Emergency Dentistry', d: 'We are proud to offer emergency dental care, and will do our best to see you the very same day.', l: ['Same-day when possible', 'Toothaches & swelling', 'Broken teeth'], img: IMG + 'office.jpg', icon: IMG + 'icon-oral-cavity.png' },
+      { t: 'Implants & Dentures', d: 'We offer high quality removable dentures, immediate dentures, implant retained dentures, and dental implants.', l: ['Dental implants', 'Implant retained dentures', 'Removable & immediate dentures'], img: IMG + 'implant-model.jpg', icon: IMG + 'icon-tooth.png' },
+      { t: 'Root Canals', d: 'A root canal is one of the most common dental procedures performed. This simple procedure can get rid of the pain and save your natural tooth.', l: ['Pain relief', 'Save your natural tooth', 'Sedation available'], img: IMG + 'root-canal.jpg', icon: IMG + 'icon-tooth.png' },
+      { t: 'Oral Surgery', d: 'Wisdom tooth removal, gum preparation for dentures, bone grafts, and complicated tooth extractions.', l: ['Wisdom teeth', 'Bone grafts', 'Complicated extractions'], img: IMG + 'oral-surgery-xray.jpg', icon: IMG + 'icon-anesthetic.png' },
+      { t: 'Cosmetic, Restorative & Hygiene', d: 'Porcelain veneers, teeth whitening, full mouth reconstruction, Invisalign and dental sealants — plus deep cleanings and complete hygiene care from our dental hygienist.', l: ['Veneers & whitening', 'Invisalign', 'Cleanings & deep cleaning'], img: IMG + 'whitening.jpg', icon: IMG + 'icon-tooth.png' },
+    ];
+    const tabs = document.querySelectorAll('.tab');
+    const panel = document.getElementById('tab-panel');
+    function setTab(i) {
+      tabs.forEach((b, j) => {
+        const on = i === j;
+        b.setAttribute('aria-selected', on);
+        b.className = 'tab group flex shrink-0 items-center gap-4 rounded-2xl p-4 text-left transition lg:p-5 ' + (on ? 'bg-night text-cream shadow-xl' : 'hover:bg-night/5');
+      });
+      const x = treatments[i];
+      panel.style.opacity = 0; panel.style.transform = 'translateY(16px)';
+      setTimeout(() => {
+        document.getElementById('tab-img').src = x.img;
+        document.getElementById('tab-icon').src = x.icon;
+        document.getElementById('tab-title').textContent = x.t;
+        document.getElementById('tab-text').textContent = x.d;
+        document.getElementById('tab-list').innerHTML = x.l.map(s => `<li class="rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-sm backdrop-blur">${s}</li>`).join('');
+        panel.style.opacity = 1; panel.style.transform = 'none';
+      }, 200);
+    }
+    tabs.forEach((b, i) => b.addEventListener('click', () => setTab(i)));
+    setTab(0);
+
+    /* ---------- reviews slider ---------- */
+    (function () {
+      const track = document.getElementById('review-track'), cards = [...track.children], dots = document.getElementById('review-dots');
+      cards.forEach((_, i) => {
+        const d = document.createElement('button');
+        d.className = 'h-2 w-2 rounded-full bg-white/25 transition-all';
+        d.setAttribute('aria-label', 'Go to review ' + (i + 1));
+        d.onclick = () => go(i);
+        dots.appendChild(d);
+      });
+      let cur = 0;
+      function go(i) { cur = (i + cards.length) % cards.length; track.scrollTo({ left: cards[cur].offsetLeft - track.offsetLeft, behavior: 'smooth' }); paint(); }
+      function paint() { [...dots.children].forEach((d, i) => d.className = 'h-2 rounded-full transition-all ' + (i === cur ? 'w-8 bg-saffron' : 'w-2 bg-white/25')); }
+      document.getElementById('rev-next').onclick = () => go(cur + 1);
+      document.getElementById('rev-prev').onclick = () => go(cur - 1);
+      track.addEventListener('scroll', () => {
+        const i = cards.findIndex(c => c.offsetLeft - track.offsetLeft >= track.scrollLeft - 10);
+        if (i > -1 && i !== cur) { cur = i; paint(); }
+      }, { passive: true });
+      paint();
+      let timer = !reduce && setInterval(() => go(cur + 1), 5000);
+      track.addEventListener('pointerenter', () => clearInterval(timer));
+    })();
+
+    /* ---------- appointment wizard ---------- */
+    const form = document.getElementById('appt-form');
+    const S = { step: 1, date: null, time: null, period: 'am', view: new Date() };
+    S.view.setDate(1);
+    const $ = id => document.getElementById(id);
+    const err = $('form-err');
+    const fmtLong = new Intl.DateTimeFormat('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+    const fmtShort = new Intl.DateTimeFormat('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+
+    function showStep(n) {
+      S.step = n;
+      form.querySelectorAll('[data-step]').forEach(s => s.classList.toggle('hidden', +s.dataset.step !== n));
+      form.querySelectorAll('.pill').forEach(p => {
+        const k = +p.dataset.pill;
+        p.className = 'pill relative rounded-2xl p-3 text-center transition ' +
+          (k < n ? 'bg-ember/15 text-ember-dark' : k === n ? 'bg-night text-cream shadow-lg' : 'bg-night/5 text-night/50');
+      });
+      $('form-nav').classList.toggle('hidden', n === 4);
+      $('btn-back').classList.toggle('invisible', n === 1);
+      $('btn-next-label').textContent = n === 3 ? 'Send appointment request' : 'Continue';
+      err.classList.add('hidden');
+    }
+
+    function fail(msg) { err.textContent = msg; err.classList.remove('hidden'); }
+
+    $('btn-back').onclick = () => showStep(S.step - 1);
+    $('btn-next').onclick = () => {
+      if (S.step === 1) {
+        if (!$('f-name').value.trim() || !$('f-phone').value.trim()) return fail('Please add your name and phone number.');
+        return showStep(2);
+      }
+      if (S.step === 2) {
+        if (!form.querySelector('input[name=service]:checked')) return fail('Please choose what you need.');
+        return showStep(3);
+      }
+      if (S.step === 3) {
+        if (!S.date || !S.time) return fail('Please pick a day and a time.');
+        finish();
+      }
+    };
+
+    // live ticket
+    function ticket() {
+      $('t-name').textContent = $('f-name').value.trim() || 'Your name';
+      $('t-patient').textContent = form.querySelector('input[name=patient]:checked').value + ' · ' + form.insurance.value;
+      const s = form.querySelector('input[name=service]:checked');
+      $('t-service').textContent = s ? s.value : '—';
+      $('t-comfort').textContent = comfortData[$('comfort').value].label;
+      $('t-date').textContent = S.date ? fmtShort.format(S.date) : '—';
+      $('t-time').textContent = S.time || '—';
+    }
+    form.addEventListener('input', ticket);
+    form.addEventListener('change', ticket);
+
+    // comfort meter
+    const comfortData = {
+      1: { e: '😎', label: 'Relaxed', tip: 'Great! A standard visit should feel easy.' },
+      2: { e: '🙂', label: 'Calm', tip: 'Nice. If you want a little help relaxing, ask about nitrous oxide.' },
+      3: { e: '😐', label: 'A bit nervous', tip: 'We can talk about nitrous oxide or oral conscious sedation at your visit.' },
+      4: { e: '😟', label: 'Nervous', tip: 'You are not alone. Ask Dr. Kari whether oral or IV sedation is right for you.' },
+      5: { e: '😰', label: 'Very anxious', tip: 'IV sleep dentistry was made for this. We will discuss whether it is a good fit for you.' },
+    };
+    function comfort() {
+      const c = comfortData[$('comfort').value];
+      $('comfort-emoji').textContent = c.e;
+      $('comfort-tip').textContent = c.tip;
+    }
+    $('comfort').addEventListener('input', comfort); comfort();
+
+    // calendar
+    function renderCal() {
+      const grid = $('cal-grid'), y = S.view.getFullYear(), m = S.view.getMonth();
+      $('cal-month').textContent = S.view.toLocaleString('en-US', { month: 'long', year: 'numeric' });
+      const today = new Date(); today.setHours(0, 0, 0, 0);
+      const max = new Date(today); max.setDate(max.getDate() + 90);
+      const first = new Date(y, m, 1).getDay(), days = new Date(y, m + 1, 0).getDate();
+      grid.innerHTML = '';
+      for (let i = 0; i < first; i++) grid.appendChild(document.createElement('span'));
+      for (let d = 1; d <= days; d++) {
+        const date = new Date(y, m, d), dow = date.getDay();
+        const off = date <= today || date > max || dow === 0;
+        const sel = S.date && date.getTime() === S.date.getTime();
+        const b = document.createElement('button');
+        b.type = 'button'; b.disabled = off; b.textContent = d;
+        b.setAttribute('aria-label', fmtLong.format(date) + (dow === 6 ? ', by appointment' : ''));
+        b.className = 'relative aspect-square rounded-xl text-sm font-semibold transition ' + (
+          off ? 'cursor-not-allowed text-night/20' + (dow === 0 ? ' line-through' : '') :
+          sel ? 'bg-ember text-white shadow-lg shadow-ember/30 scale-110' :
+          'bg-white hover:bg-night hover:text-cream');
+        if (dow === 6 && !off) b.insertAdjacentHTML('beforeend', '<span class="absolute bottom-1 left-1/2 size-1 -translate-x-1/2 rounded-full bg-saffron"></span>');
+        b.onclick = () => { S.date = date; S.time = null; renderCal(); renderSlots(); ticket(); };
+        grid.appendChild(b);
+      }
+      const now = new Date(); now.setDate(1); now.setHours(0,0,0,0);
+      $('cal-prev').disabled = S.view <= now;
+      $('cal-prev').classList.toggle('opacity-30', S.view <= now);
+    }
+    $('cal-prev').onclick = () => { S.view.setMonth(S.view.getMonth() - 1); renderCal(); };
+    $('cal-next').onclick = () => { if (S.view.getMonth() - new Date().getMonth() < 3) { S.view.setMonth(S.view.getMonth() + 1); renderCal(); } };
+
+    // time slots
+    document.querySelectorAll('.period').forEach(p => p.onclick = () => { S.period = p.dataset.period; renderSlots(); });
+    function renderSlots() {
+      document.querySelectorAll('.period').forEach(p => p.className = 'period flex-1 rounded-xl py-2.5 transition ' + (p.dataset.period === S.period ? 'bg-white shadow' : 'text-night/50'));
+      const box = $('slots'); box.innerHTML = '';
+      $('slot-hint').classList.toggle('hidden', !!S.date);
+      if (!S.date) return;
+      const startM = S.period === 'am' ? 8 * 60 : 12 * 60, endM = S.period === 'am' ? 11 * 60 + 30 : 16 * 60 + 30;
+      for (let t = startM, k = 0; t <= endM; t += 30, k++) {
+        const h = Math.floor(t / 60), mm = t % 60;
+        const label = `${((h + 11) % 12) + 1}:${mm ? '30' : '00'} ${h < 12 ? 'AM' : 'PM'}`;
+        const b = document.createElement('button');
+        b.type = 'button'; b.textContent = label;
+        b.style.animationDelay = (k * 40) + 'ms';
+        b.className = 'animate-word rounded-xl border-2 py-3 text-sm font-semibold transition ' +
+          (S.time === label ? 'border-night bg-night text-cream shadow-lg' : 'border-night/10 bg-white hover:border-ember');
+        b.onclick = () => { S.time = label; renderSlots(); ticket(); };
+        box.appendChild(b);
+      }
+    }
+
+    function finish() {
+      const svc = form.querySelector('input[name=service]:checked').value;
+      const slot = fmtLong.format(S.date) + ' at ' + S.time;
+      const body = [
+        'Name: ' + $('f-name').value, 'Phone: ' + $('f-phone').value, 'Email: ' + $('f-email').value,
+        'Patient: ' + form.querySelector('input[name=patient]:checked').value, 'Insurance: ' + form.insurance.value,
+        'Treatment: ' + svc, 'Comfort level: ' + comfortData[$('comfort').value].label,
+        'Preferred slot: ' + slot, 'Notes: ' + form.notes.value
+      ].join('\n');
+      $('mailto-link').href = 'mailto:vipfamily.sedationdentistry@gmail.com?subject=' +
+        encodeURIComponent('Appointment request – ' + $('f-name').value) + '&body=' + encodeURIComponent(body);
+      showStep(4);
+    }
+
+    $('restart').onclick = () => { form.reset(); S.date = S.time = null; comfort(); renderCal(); renderSlots(); ticket(); showStep(1); };
+
+    renderCal(); renderSlots(); ticket(); showStep(1);
+  </script>
+</body>
+</html>
